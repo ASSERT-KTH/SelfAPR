@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: SelfAPR
+repository-code: https://github.com/ASSERT-KTH/SelfAPR
+authors:
+- family-names: Ye
+  given-names: He
+- family-names: Martinez
+  given-names: Matias
+- family-names: Luo
+  given-names: Xiapu
+- family-names: Zhang
+  given-names: Tao
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: conference-paper
+  title: 'SelfAPR: Self-Supervised Program Repair with Test Execution Diagnostics'
+  authors:
+  - family-names: Ye
+    given-names: He
+  - family-names: Martinez
+    given-names: Matias
+  - family-names: Luo
+    given-names: Xiapu
+  - family-names: Zhang
+    given-names: Tao
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2023
+  collection-title: Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering
+  doi: 10.1145/3551349.3556926
+  url: https://arxiv.org/abs/2203.12755
+  identifiers:
+  - type: other
+    value: arXiv:2203.12755
